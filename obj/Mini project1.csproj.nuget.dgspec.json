@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/tasneeemsaud/RiderProjects/Mini project1/Mini project1.csproj": {}
+  },
+  "projects": {
+    "/Users/tasneeemsaud/RiderProjects/Mini project1/Mini project1.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tasneeemsaud/RiderProjects/Mini project1/Mini project1.csproj",
+        "projectName": "Mini project1",
+        "projectPath": "/Users/tasneeemsaud/RiderProjects/Mini project1/Mini project1.csproj",
+        "packagesPath": "/Users/tasneeemsaud/.nuget/packages/",
+        "outputPath": "/Users/tasneeemsaud/RiderProjects/Mini project1/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tasneeemsaud/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net10.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net10.0": {
+            "targetAlias": "net10.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net10.0": {
+          "targetAlias": "net10.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/tasneeemsaud/.dotnet/sdk/10.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

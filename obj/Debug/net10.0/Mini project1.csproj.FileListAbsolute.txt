@@ -1,0 +1,14 @@
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/Mini project1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/Mini project1.AssemblyInfoInputs.cache
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/Mini project1.AssemblyInfo.cs
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/Mini project1.csproj.CoreCompileInputs.cache
+/Users/tasneeemsaud/RiderProjects/Mini project1/bin/Debug/net10.0/Mini project1
+/Users/tasneeemsaud/RiderProjects/Mini project1/bin/Debug/net10.0/Mini project1.deps.json
+/Users/tasneeemsaud/RiderProjects/Mini project1/bin/Debug/net10.0/Mini project1.runtimeconfig.json
+/Users/tasneeemsaud/RiderProjects/Mini project1/bin/Debug/net10.0/Mini project1.dll
+/Users/tasneeemsaud/RiderProjects/Mini project1/bin/Debug/net10.0/Mini project1.pdb
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/Mini project1.dll
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/refint/Mini project1.dll
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/Mini project1.pdb
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/Mini project1.genruntimeconfig.cache
+/Users/tasneeemsaud/RiderProjects/Mini project1/obj/Debug/net10.0/ref/Mini project1.dll
